@@ -11,4 +11,7 @@ ETL Pipeline Notebook (Unity Catalog)
    - main.nyc_taxi.dim_passenger
    - main.nyc_taxi.fact_trips
 
-Re-run with new CSVs to simulate incremental loads.
+Post creating this prototype , next steps include using Devin to implement:
+1. Incremental Load from github repo/Catalog(To be tested if it can be done via github repo).
+2. SCD from scd 1 to scd 2
+3. To be decided
